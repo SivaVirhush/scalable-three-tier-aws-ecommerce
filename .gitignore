@@ -1,0 +1,36 @@
+# Local environment and credentials
+.env
+.env.*
+*.env
+.envrc
+*.local
+*.local.*
+!.env.example
+!.env.*.example
+.aws/
+.ssh/
+.netrc
+.pgpass
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, builds, and test output
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.coverage
+htmlcov/
+
+# Local data, logs, and workstation files
+*.log
+*.dump
+*.sql.gz
+*.sqlite*
+.DS_Store
+Thumbs.db
